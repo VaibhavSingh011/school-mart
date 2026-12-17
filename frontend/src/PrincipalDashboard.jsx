@@ -1,3 +1,4 @@
+import { API_URL } from './config';
 import React, { useEffect, useState } from 'react';
 import { School, IndianRupee, ShoppingBag, LogOut, CheckCircle, Clock, Truck } from 'lucide-react';
 
@@ -5,7 +6,7 @@ export default function PrincipalDashboard({ school, onLogout }) {
   const [data, setData] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/principal/${school.id}`)
+    fetch(`${API_URL}/api/principal/${school.id}`)
       .then(res => res.json())
       .then(setData);
   }, [school.id]);
