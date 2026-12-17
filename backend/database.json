@@ -1,0 +1,223 @@
+{
+  "students": [
+    {
+      "id": "STU-1797500958992",
+      "name": "vaibhav singh",
+      "phone": "9198968002",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "password": "RamJi@123"
+    },
+    {
+      "id": "STU-1797503604550",
+      "name": "sdvs",
+      "phone": "dx b",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "password": "fdbd"
+    }
+  ],
+  "schools": [
+    {
+      "id": "sch1",
+      "name": "DPS Kalyanpur, Kanpur",
+      "principalName": "Dr. R.K. Sharma",
+      "username": "dpskanpur",
+      "password": "123",
+      "commissionPercent": 10
+    },
+    {
+      "id": "sch2",
+      "name": "Dr. Virendra Swarup Education Centre",
+      "principalName": "Mrs. Sunita Verma",
+      "username": "vsec",
+      "password": "123",
+      "commissionPercent": 12
+    },
+    {
+      "id": "sch3",
+      "name": "Allenhouse Public School, Khalasi Line",
+      "principalName": "Mr. Amitabh Singh",
+      "username": "allenhouse",
+      "password": "123",
+      "commissionPercent": 10
+    },
+    {
+      "id": "sch4",
+      "name": "PSIT / College Student (General)",
+      "principalName": "College Coordinator",
+      "username": "psit",
+      "password": "123",
+      "commissionPercent": 8
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1005",
+      "studentName": "sdvs",
+      "phone": "dx b",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "address": "bdvsb",
+      "items": "Classmate Long Notebook - 180 Pages Single Line (Pack of 6) (x1)",
+      "totalAmount": 310,
+      "commissionAmount": 31,
+      "paymentMethod": "Paid Online (UPI)",
+      "status": "Pending",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "ORD-1004",
+      "studentName": "vaibhav singh",
+      "phone": "9198968002",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "address": "kjwnl",
+      "items": "NCERT Mathematics Textbook - Class 10 (Latest Edition) (x1)",
+      "totalAmount": 185,
+      "commissionAmount": 19,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Delivered",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "ORD-1003",
+      "phone": "vuv",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "address": "vu",
+      "items": "NCERT Mathematics Textbook - Class 10 (Latest Edition) (x1)",
+      "totalAmount": 185,
+      "commissionAmount": 19,
+      "paymentMethod": "Paid Online (UPI)",
+      "status": "Delivered",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ORD-1002",
+      "phone": "9198968002",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "address": "8\\18",
+      "items": "Reynolds Trimax Gold & Blue Gel Pen Set (Pack of 5) (x1)",
+      "totalAmount": 225,
+      "commissionAmount": 23,
+      "paymentMethod": "Paid Online (UPI)",
+      "status": "Delivered",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ORD-1001",
+      "studentName": "Aarav Gupta",
+      "phone": "9876541111",
+      "schoolName": "DPS Kalyanpur, Kanpur",
+      "address": "112/45 Swaroop Nagar, Kanpur",
+      "items": "NCERT Maths Class 10 (x1), Classmate Notebooks (x1)",
+      "totalAmount": 470,
+      "commissionAmount": 47,
+      "status": "Delivered",
+      "date": "2026-12-15"
+    }
+  ],
+  "bookLists": [],
+  "products": [
+    {
+      "id": 1,
+      "name": "NCERT Mathematics Textbook - Class 10 (Latest Edition)",
+      "category": "Books",
+      "studentClass": "Class 10",
+      "price": 160,
+      "mrp": 190,
+      "rating": 4.8,
+      "reviews": 342,
+      "tag": "Bestseller",
+      "desc": "Official NCERT Mathematics textbook for Class 10 CBSE & UP Board students.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 2,
+      "name": "Classmate Long Notebook - 180 Pages Single Line (Pack of 6)",
+      "category": "Notebooks",
+      "studentClass": "All Classes",
+      "price": 310,
+      "mrp": 360,
+      "rating": 4.9,
+      "reviews": 518,
+      "tag": "14% Off",
+      "desc": "High-quality smooth eco-friendly paper notebooks. Ideal for school & college.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 3,
+      "name": "Reynolds Trimax Gold & Blue Gel Pen Set (Pack of 5)",
+      "category": "Pens & Art",
+      "studentClass": "All Classes",
+      "price": 225,
+      "mrp": 250,
+      "rating": 4.7,
+      "reviews": 289,
+      "tag": "Exam Special",
+      "desc": "Waterproof ink, smudge-free smooth writing gel pens trusted by toppers.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 4,
+      "name": "NCERT Science & Lab Manual Combo - Class 10",
+      "category": "Books",
+      "studentClass": "Class 10",
+      "price": 245,
+      "mrp": 290,
+      "rating": 4.8,
+      "reviews": 195,
+      "tag": "Combo Deal",
+      "desc": "Complete Physics, Chemistry, and Biology NCERT textbook with practical lab manual.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 5,
+      "name": "A4 Spiral Bound Engineering & College Register (400 Pages)",
+      "category": "Notebooks",
+      "studentClass": "College / B.Tech",
+      "price": 145,
+      "mrp": 180,
+      "rating": 4.8,
+      "reviews": 410,
+      "tag": "College Choice",
+      "desc": "Thick 70 GSM pages with 5-subject dividers. Best for B.Tech & competitive notes.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 6,
+      "name": "Camlin Scholar Mathematical Geometry & Compass Box",
+      "category": "Pens & Art",
+      "studentClass": "Class 9",
+      "price": 135,
+      "mrp": 165,
+      "rating": 4.6,
+      "reviews": 156,
+      "tag": "Essential",
+      "desc": "Rust-free metal compass, divider, 15cm scale, protractor, and set squares.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 7,
+      "name": "Complete Exam Starter Kit (4 Copies + 5 Pens + Exam Pad)",
+      "category": "Combo Deals",
+      "studentClass": "All Classes",
+      "price": 299,
+      "mrp": 410,
+      "rating": 4.9,
+      "reviews": 620,
+      "tag": "Super Saver",
+      "desc": "Exam clipboard, 4 registers, blue/black pens & scale in one student combo.",
+      "img": "https://placehold.co"
+    },
+    {
+      "id": 8,
+      "name": "Scientific Calculator FX-991ES Plus (Engineering & Class 11-12)",
+      "category": "Pens & Art",
+      "studentClass": "College / B.Tech",
+      "price": 890,
+      "mrp": 1095,
+      "rating": 4.9,
+      "reviews": 475,
+      "tag": "Top Rated",
+      "desc": "417 functions, natural textbook display, matrix & equation solver for engineering.",
+      "img": "https://placehold.co"
+    }
+  ]
+}
