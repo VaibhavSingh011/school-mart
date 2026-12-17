@@ -1,3 +1,4 @@
+import { API_URL } from './config';
 import React, { useState } from 'react';
 import { BookOpen, User, Phone, Lock, School, ArrowRight, ShieldCheck } from 'lucide-react';
 
@@ -19,7 +20,7 @@ export default function AuthPage({ schools, onAuthSuccess }) {
           setLoading(false);
           return;
         }
-        const res = await fetch('http://localhost:5000/api/signup', {
+        const res = await fetch(API_URL + '/api/signup', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -36,7 +37,7 @@ export default function AuthPage({ schools, onAuthSuccess }) {
           setError(data.message || 'Registration failed');
         }
       } else {
-        const res = await fetch('http://localhost:5000/api/login', {
+        const res = await fetch(API_URL + '/api/login', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
